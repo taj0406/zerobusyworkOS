@@ -1,0 +1,11 @@
+*.sqlite
+*.db
+.env*
+freellmapi/
+renders/
+mac-page1/renders/
+temp/
+*.mp4
+*.mov
+*.wav
+node_modules/
