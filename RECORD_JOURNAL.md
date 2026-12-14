@@ -24,3 +24,7 @@
 - **Motion:** 21 progressive 3-layer beats (primary entrance + secondary `#FACC15` sweep/bar + ambient dot-grid drift & camera scale `1.00 -> 1.045`) synced to `subtitles.vtt`.
 - **SFX:** 5 synthesized WAVs (`whoosh`, `pop`, `tick`, `settle`, `chime`) mixed under `narration.mp3` via `FFmpeg`.
 - **Output:** `mac-page1/out/MAC-001/MAC-001.mp4` (1.3MB, 1080x1920, 41.06s); temp frames/WAVs cleaned.
+
+## 2026-12-14 — MAC-001 Comment CTA Update
+- **CTA:** Updated `script.txt`, `voice_direction_sheet.md`, `subtitles.vtt`, and `build_v3.py` final card to `"Comment the word 'OS', and I'll DM you the link."`
+- **Export:** Regenerated `narration.mp3` + `MAC-001.mp4` (734KB, 1080x1920) with 5-SFX mix; temp frames/WAVs cleaned.

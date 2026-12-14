@@ -107,8 +107,8 @@ def render_act_html(act, step, zoom, grid_y):
         sub = f'<span class="{s2}">No subscriptions. Zero setup headaches.</span>'
         body = f"""
         <div class="cta-card {s3}">
-          <div class="cta-title">DM me the word <mark class="{s4}">"OS"</mark></div>
-          <div class="cta-url {s4}">I'll send you the link.</div>
+          <div class="cta-title">Comment the word <mark class="{s4}">"OS"</mark></div>
+          <div class="cta-url {s4}">and I'll DM you the link.</div>
         </div>"""
 
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
