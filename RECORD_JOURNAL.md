@@ -14,3 +14,8 @@
 - **Script & CTA:** Rewrote in direct conversational language; replaced "Link in bio" with keyword DM CTA (`DM me the word "OS" and I'll send you the link`).
 - **Voiceover:** `en-US-AndrewMultilingualNeural` (`--rate=+4%`), 41.064s + `subtitles.vtt`.
 - **Visuals & SFX:** 16 progressive voice-synced beats with subtle zoom, synthesized WAV SFX (`whoosh`, `pop`, `tick`, `chime`) mixed under narration via `FFmpeg`, exported to `mac-page1/out/MAC-001/MAC-001.mp4` (1.1MB), temp files cleaned.
+
+## 2026-12-14 — System Upgrade: GSAP + LottieFiles Motion Spec & Exclusion List
+- **FreeLLMAPI:** Verified silent background service on `http://127.0.0.1:3001/v1/models` (HTTP 200, 345 models).
+- **Installed Skills:** Cloned `greensock/gsap-skills` and `LottieFiles/motion-design-skill` into `~/Services/skills/` and wired 80–1200ms duration tables, natural easing, staggers, and 3-layer motion into `mac-page1/MOTION_SPEC.md`.
+- **Permanent Exclusion List (Never Install/Use):** `youtube-agent-skill`, `Remotion`, `gongnyang/reelforge`, `teardown`, `anatomy-reveal-skill`, `WebGL-Fluid-Simulation`, `spark`, `img2threejs`, `three.quarks`, `cinetic`, `huashu-motion`, `huashu-art-motion`, `openfilm`, `motion-canvas`, `manim`, `mg-styles-15`, `rea-video`, `Real-ESRGAN`.
