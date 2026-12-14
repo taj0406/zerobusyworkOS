@@ -9,3 +9,8 @@
 - **Voice:** `edge-tts` (`en-US-AndrewNeural`), 40.512s narration + `subtitles.vtt` cues.
 - **Visuals:** 5-act Vox-style light editorial sequence (`#FAF8F5` warm paper dot-grid, `#FFFFFF` cards, `#FACC15` highlighter sweeps, `#111827` ink, 0 faces, 0 characters).
 - **Render:** Sequential Chrome headless keyframe snapshots inspected -> `FFmpeg` export to `mac-page1/out/MAC-001/MAC-001.mp4` (923KB, 1080x1920, excluded from Git) -> temp PNG/HTML files cleaned.
+
+## 2026-12-14 — MAC-001 v2 Upgrade (Conversational + Progressive Motion + SFX)
+- **Script & CTA:** Rewrote in direct conversational language; replaced "Link in bio" with keyword DM CTA (`DM me the word "OS" and I'll send you the link`).
+- **Voiceover:** `en-US-AndrewMultilingualNeural` (`--rate=+4%`), 41.064s + `subtitles.vtt`.
+- **Visuals & SFX:** 16 progressive voice-synced beats with subtle zoom, synthesized WAV SFX (`whoosh`, `pop`, `tick`, `chime`) mixed under narration via `FFmpeg`, exported to `mac-page1/out/MAC-001/MAC-001.mp4` (1.1MB), temp files cleaned.
