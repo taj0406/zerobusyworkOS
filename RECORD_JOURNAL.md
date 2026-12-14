@@ -3,3 +3,9 @@
 ## 2026-12-13
 - **Stage 1:** Installed `tashfeenahmed/freellmapi` in `freellmapi/` (gitignored), bound to `127.0.0.1:3001`, enabled encrypted local SQLite (`freeapi.db`) with `ENCRYPTION_KEY` in `.env.local`.
 - **Stage 2:** Built `freellmapi/client/dist` (`http://127.0.0.1:3001/` HTTP 200), verified `/v1/chat/completions` (`model: "auto"`), created `mac-page1/{scripts,voice,diagrams,renders}` and `pipeline/` blueprints, and initialized Git remote `origin` -> `https://github.com/taj0406/zerobusyworkOS.git`.
+
+## 2026-12-14 — Stage 3: MAC-001 Production & Render
+- **Asset:** `MAC-001` (Leads pillar — "You don't have a lead problem. You have a memory problem.")
+- **Voice:** `edge-tts` (`en-US-AndrewNeural`), 40.512s narration + `subtitles.vtt` cues.
+- **Visuals:** 5-act Vox-style light editorial sequence (`#FAF8F5` warm paper dot-grid, `#FFFFFF` cards, `#FACC15` highlighter sweeps, `#111827` ink, 0 faces, 0 characters).
+- **Render:** Sequential Chrome headless keyframe snapshots inspected -> `FFmpeg` export to `mac-page1/out/MAC-001/MAC-001.mp4` (923KB, 1080x1920, excluded from Git) -> temp PNG/HTML files cleaned.
